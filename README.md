@@ -4,6 +4,7 @@ Livery editor for **CarX Drift Racing Online** (NVA) and **Prevail**. Paint on a
 
 ## Download
 
+- **Easiest: [JYN Launcher](https://github.com/jebb284/jyn-launcher/releases/latest/download/JYN-Launcher-Setup.exe)** - installs JYN FACTORY (plus JYNPAD and JYN VIDEO) and keeps it updated by itself
 - **App** (9.7 MB): [latest release](https://github.com/jebb284/jyn-factory/releases/latest)
 - **Sticker pack** (1.15 GB, optional - sponsor logos, decor, tribals): see the Google Drive link below
 
